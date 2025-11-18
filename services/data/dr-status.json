@@ -1,0 +1,8 @@
+{
+  "lastReplication": "2025-11-18T04:46:39.936Z",
+  "replicationStatus": "completed",
+  "totalReplications": 1,
+  "region": "secondary",
+  "primaryRegion": "us-east-1",
+  "secondaryRegion": "us-west-2"
+}

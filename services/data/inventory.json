@@ -1,0 +1,20 @@
+[
+  {
+    "id": "101",
+    "name": "Vestido Elegante",
+    "stock": 50,
+    "price": 299.99
+  },
+  {
+    "id": "102",
+    "name": "Blusa Casual",
+    "stock": 30,
+    "price": 89.99
+  },
+  {
+    "id": "103",
+    "name": "Pantalón Formal",
+    "stock": 25,
+    "price": 199.99
+  }
+]

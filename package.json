@@ -1,0 +1,32 @@
+{
+  "name": "valery-fashion-architecture-demo",
+  "version": "1.0.0",
+  "description": "Demo de arquitectura de TI para Valery Fashion - Sistema mockeado para demostración",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*"
+  ],
+  "scripts": {
+    "install:all": "pnpm install",
+    "dev": "pnpm --parallel --filter \"./apps/*\" --filter \"./services/*\" dev",
+    "dev:portal": "pnpm --filter portal-web dev",
+    "dev:gateway": "pnpm --filter api-gateway dev",
+    "dev:erp": "pnpm --filter erp-service dev",
+    "dev:db": "pnpm --filter db-mock dev",
+    "dev:monitoring": "pnpm --filter monitoring dev",
+    "dev:backup": "pnpm --filter backup-service dev",
+    "dev:dr": "pnpm --filter dr-region dev",
+    "build": "pnpm --recursive build",
+    "start:all": "pnpm --parallel --filter \"./apps/*\" --filter \"./services/*\" start"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
+
