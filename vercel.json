@@ -1,6 +1,5 @@
 {
-  "buildCommand": "cd apps/portal-web && pnpm install && pnpm build",
-  "outputDirectory": "apps/portal-web/dist",
-  "installCommand": "pnpm install",
-  "framework": "vite"
+  "buildCommand": "pnpm install && cd apps/portal-web && pnpm build && cp -r dist ../../dist",
+  "outputDirectory": "dist",
+  "installCommand": "pnpm install"
 }
