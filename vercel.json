@@ -1,5 +1,5 @@
 {
-  "buildCommand": "pnpm install && cd apps/portal-web && pnpm build && cp -r dist ../../dist",
+  "buildCommand": "bash build-vercel.sh",
   "outputDirectory": "dist",
   "installCommand": "pnpm install"
 }
