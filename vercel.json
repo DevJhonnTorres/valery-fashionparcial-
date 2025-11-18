@@ -1,23 +1,6 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "apps/portal-web/package.json",
-      "use": "@vercel/static-build",
-      "config": {
-        "distDir": "apps/portal-web/dist"
-      }
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "apps/portal-web/$1"
-    }
-  ],
-  "buildCommand": "cd apps/portal-web && pnpm install && pnpm build",
+  "buildCommand": "bash apps/portal-web/build.sh",
   "outputDirectory": "apps/portal-web/dist",
   "installCommand": "pnpm install",
-  "framework": "vite"
+  "framework": null
 }
-

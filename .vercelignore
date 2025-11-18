@@ -1,0 +1,7 @@
+services/
+apps/api-gateway/
+data/
+*.log
+node_modules/
+dist/
+
