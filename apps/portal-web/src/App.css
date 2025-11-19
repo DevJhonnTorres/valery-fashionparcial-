@@ -773,6 +773,245 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
+/* Filters and Search */
+.filters-section {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.filter-select {
+  padding: 12px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Status Select */
+.status-select {
+  padding: 6px 12px;
+  border: 2px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-icon:hover:not(:disabled) {
+  background: #f3f4f6;
+  transform: scale(1.1);
+}
+
+.btn-icon.danger:hover:not(:disabled) {
+  background: #fee2e2;
+}
+
+.btn-icon:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 0.875rem;
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.4);
+}
+
+/* Product Actions */
+.product-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.product-actions .btn {
+  flex: 1;
+}
+
+/* Charts */
+.chart-section {
+  background: #f8f9fa;
+  padding: 24px;
+  border-radius: 12px;
+  margin-top: 30px;
+}
+
+.chart-section h3 {
+  color: #374151;
+  margin-bottom: 20px;
+  font-size: 1.25rem;
+}
+
+.chart-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.chart-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chart-label {
+  min-width: 120px;
+  text-transform: capitalize;
+  font-weight: 600;
+  color: #374151;
+}
+
+.chart-bar {
+  flex: 1;
+  height: 30px;
+  background: #e5e7eb;
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+}
+
+.chart-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s ease;
+  border-radius: 6px;
+}
+
+.chart-value {
+  min-width: 80px;
+  text-align: right;
+  font-weight: 600;
+  color: #374151;
+}
+
+.stat-change {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* Badge Tiers */
+.badge-tier-premium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-tier-standard {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+/* Order Details Modal */
+.modal-large {
+  max-width: 800px;
+}
+
+.order-details {
+  padding: 24px;
+}
+
+.detail-section {
+  margin-bottom: 32px;
+}
+
+.detail-section h3 {
+  color: #374151;
+  margin-bottom: 16px;
+  font-size: 1.125rem;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 8px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-label {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.detail-value {
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.detail-value.highlight {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #667eea;
+}
+
 @media (max-width: 768px) {
   .header h1 {
     font-size: 2rem;
@@ -814,5 +1053,39 @@ body {
   
   .form-actions .btn {
     width: 100%;
+  }
+
+  .filters-section {
+    flex-direction: column;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .filter-select {
+    width: 100%;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .chart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .chart-label {
+    min-width: auto;
+  }
+
+  .chart-value {
+    min-width: auto;
+    text-align: left;
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
   }
 }

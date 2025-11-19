@@ -189,6 +189,175 @@ app.get('/api/customers', async (req, res) => {
 });
 
 /**
+ * GET /api/orders/:id
+ * Obtiene un pedido específico
+ * Reenvía a erp-service
+ */
+app.get('/api/orders/:id', async (req, res) => {
+  try {
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, `/internal/erp/orders/${req.params.id}`, 'GET');
+    res.json(result);
+  } catch (error: any) {
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
+ * PUT /api/orders/:id
+ * Actualiza un pedido
+ * Reenvía a erp-service
+ */
+app.put('/api/orders/:id', async (req, res) => {
+  try {
+    await sendLog('info', 'Actualización de pedido recibida', { path: `/api/orders/${req.params.id}`, method: 'PUT' });
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, `/internal/erp/orders/${req.params.id}`, 'PUT', req.body);
+    res.json(result);
+  } catch (error: any) {
+    await sendLog('error', `Error actualizando pedido: ${error.message}`);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
+ * DELETE /api/orders/:id
+ * Elimina un pedido
+ * Reenvía a erp-service
+ */
+app.delete('/api/orders/:id', async (req, res) => {
+  try {
+    await sendLog('info', 'Eliminación de pedido recibida', { path: `/api/orders/${req.params.id}`, method: 'DELETE' });
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, `/internal/erp/orders/${req.params.id}`, 'DELETE');
+    res.json(result);
+  } catch (error: any) {
+    await sendLog('error', `Error eliminando pedido: ${error.message}`);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
+ * POST /api/inventory
+ * Crea un nuevo producto
+ * Reenvía a erp-service
+ */
+app.post('/api/inventory', async (req, res) => {
+  try {
+    await sendLog('info', 'Creación de producto recibida', { path: '/api/inventory', method: 'POST' });
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, '/internal/erp/inventory', 'POST', req.body);
+    res.json(result);
+  } catch (error: any) {
+    await sendLog('error', `Error creando producto: ${error.message}`);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
+ * PUT /api/inventory/:id
+ * Actualiza un producto
+ * Reenvía a erp-service
+ */
+app.put('/api/inventory/:id', async (req, res) => {
+  try {
+    await sendLog('info', 'Actualización de producto recibida', { path: `/api/inventory/${req.params.id}`, method: 'PUT' });
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, `/internal/erp/inventory/${req.params.id}`, 'PUT', req.body);
+    res.json(result);
+  } catch (error: any) {
+    await sendLog('error', `Error actualizando producto: ${error.message}`);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
+ * DELETE /api/inventory/:id
+ * Elimina un producto
+ * Reenvía a erp-service
+ */
+app.delete('/api/inventory/:id', async (req, res) => {
+  try {
+    await sendLog('info', 'Eliminación de producto recibida', { path: `/api/inventory/${req.params.id}`, method: 'DELETE' });
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, `/internal/erp/inventory/${req.params.id}`, 'DELETE');
+    res.json(result);
+  } catch (error: any) {
+    await sendLog('error', `Error eliminando producto: ${error.message}`);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
+ * POST /api/customers
+ * Crea un nuevo cliente
+ * Reenvía a erp-service
+ */
+app.post('/api/customers', async (req, res) => {
+  try {
+    await sendLog('info', 'Creación de cliente recibida', { path: '/api/customers', method: 'POST' });
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, '/internal/erp/customers', 'POST', req.body);
+    res.json(result);
+  } catch (error: any) {
+    await sendLog('error', `Error creando cliente: ${error.message}`);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
+ * PUT /api/customers/:id
+ * Actualiza un cliente
+ * Reenvía a erp-service
+ */
+app.put('/api/customers/:id', async (req, res) => {
+  try {
+    await sendLog('info', 'Actualización de cliente recibida', { path: `/api/customers/${req.params.id}`, method: 'PUT' });
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, `/internal/erp/customers/${req.params.id}`, 'PUT', req.body);
+    res.json(result);
+  } catch (error: any) {
+    await sendLog('error', `Error actualizando cliente: ${error.message}`);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
+ * DELETE /api/customers/:id
+ * Elimina un cliente
+ * Reenvía a erp-service
+ */
+app.delete('/api/customers/:id', async (req, res) => {
+  try {
+    await sendLog('info', 'Eliminación de cliente recibida', { path: `/api/customers/${req.params.id}`, method: 'DELETE' });
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, `/internal/erp/customers/${req.params.id}`, 'DELETE');
+    res.json(result);
+  } catch (error: any) {
+    await sendLog('error', `Error eliminando cliente: ${error.message}`);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
  * GET /api/reports
  * Genera un reporte consolidado
  * Reenvía a erp-service

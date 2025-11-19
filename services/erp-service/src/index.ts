@@ -152,6 +152,74 @@ app.get('/internal/erp/orders', async (req, res) => {
   }
 });
 
+// GET /internal/erp/orders/:id
+// Obtiene un pedido específico
+app.get('/internal/erp/orders/:id', async (req, res) => {
+  try {
+    const dbResponse = await axios.get(`${DB_MOCK_URL}/db/orders/${req.params.id}`);
+    res.json({ 
+      success: true, 
+      data: dbResponse.data.data,
+      module: 'ventas'
+    });
+  } catch (error: any) {
+    if (error.response?.status === 404) {
+      res.status(404).json({ success: false, error: 'Pedido no encontrado' });
+    } else {
+      res.status(500).json({ success: false, error: 'Error consultando pedido' });
+    }
+  }
+});
+
+// PUT /internal/erp/orders/:id
+// Actualiza un pedido (módulo de Ventas)
+app.put('/internal/erp/orders/:id', async (req, res) => {
+  try {
+    console.log(`[ERP-SERVICE] 🛒 Módulo VENTAS - Actualizando pedido ${req.params.id}`);
+    
+    const dbResponse = await axios.put(`${DB_MOCK_URL}/db/orders/${req.params.id}`, req.body);
+    
+    await sendLog('info', `Pedido actualizado`, { orderId: req.params.id, updates: req.body });
+    
+    res.json({ 
+      success: true, 
+      data: dbResponse.data.data,
+      module: 'ventas',
+      message: 'Pedido actualizado exitosamente'
+    });
+  } catch (error: any) {
+    console.error('[ERP-SERVICE] ❌ Error actualizando pedido:', error.message);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error actualizando pedido' 
+    });
+  }
+});
+
+// DELETE /internal/erp/orders/:id
+// Elimina un pedido (módulo de Ventas)
+app.delete('/internal/erp/orders/:id', async (req, res) => {
+  try {
+    console.log(`[ERP-SERVICE] 🛒 Módulo VENTAS - Eliminando pedido ${req.params.id}`);
+    
+    await axios.delete(`${DB_MOCK_URL}/db/orders/${req.params.id}`);
+    
+    await sendLog('info', `Pedido eliminado`, { orderId: req.params.id });
+    
+    res.json({ 
+      success: true, 
+      message: 'Pedido eliminado exitosamente',
+      module: 'ventas'
+    });
+  } catch (error: any) {
+    console.error('[ERP-SERVICE] ❌ Error eliminando pedido:', error.message);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error eliminando pedido' 
+    });
+  }
+});
+
 /**
  * ========== MÓDULO DE INVENTARIO ==========
  * Gestiona el inventario de productos
@@ -180,6 +248,77 @@ app.get('/internal/erp/inventory', async (req, res) => {
   }
 });
 
+// POST /internal/erp/inventory
+// Crea un nuevo producto (módulo de Logística)
+app.post('/internal/erp/inventory', async (req, res) => {
+  try {
+    console.log(`[ERP-SERVICE] 📦 Módulo LOGÍSTICA - Creando nuevo producto`);
+    
+    const dbResponse = await axios.post(`${DB_MOCK_URL}/db/inventory`, req.body);
+    
+    await sendLog('info', `Producto creado`, { productId: dbResponse.data.data.id });
+    
+    res.json({ 
+      success: true, 
+      data: dbResponse.data.data,
+      module: 'logistica',
+      message: 'Producto creado exitosamente'
+    });
+  } catch (error: any) {
+    console.error('[ERP-SERVICE] ❌ Error creando producto:', error.message);
+    res.status(500).json({ success: false, error: 'Error creando producto' });
+  }
+});
+
+// PUT /internal/erp/inventory/:id
+// Actualiza un producto (módulo de Logística)
+app.put('/internal/erp/inventory/:id', async (req, res) => {
+  try {
+    console.log(`[ERP-SERVICE] 📦 Módulo LOGÍSTICA - Actualizando producto ${req.params.id}`);
+    
+    const dbResponse = await axios.put(`${DB_MOCK_URL}/db/inventory/${req.params.id}`, req.body);
+    
+    await sendLog('info', `Producto actualizado`, { productId: req.params.id });
+    
+    res.json({ 
+      success: true, 
+      data: dbResponse.data.data,
+      module: 'logistica',
+      message: 'Producto actualizado exitosamente'
+    });
+  } catch (error: any) {
+    console.error('[ERP-SERVICE] ❌ Error actualizando producto:', error.message);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error actualizando producto' 
+    });
+  }
+});
+
+// DELETE /internal/erp/inventory/:id
+// Elimina un producto (módulo de Logística)
+app.delete('/internal/erp/inventory/:id', async (req, res) => {
+  try {
+    console.log(`[ERP-SERVICE] 📦 Módulo LOGÍSTICA - Eliminando producto ${req.params.id}`);
+    
+    await axios.delete(`${DB_MOCK_URL}/db/inventory/${req.params.id}`);
+    
+    await sendLog('info', `Producto eliminado`, { productId: req.params.id });
+    
+    res.json({ 
+      success: true, 
+      message: 'Producto eliminado exitosamente',
+      module: 'logistica'
+    });
+  } catch (error: any) {
+    console.error('[ERP-SERVICE] ❌ Error eliminando producto:', error.message);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error eliminando producto' 
+    });
+  }
+});
+
 /**
  * ========== MÓDULO DE CLIENTES ==========
  * Gestiona información de clientes
@@ -205,6 +344,77 @@ app.get('/internal/erp/customers', async (req, res) => {
   } catch (error: any) {
     console.error('[ERP-SERVICE] ❌ Error consultando clientes:', error.message);
     res.status(500).json({ success: false, error: 'Error consultando clientes' });
+  }
+});
+
+// POST /internal/erp/customers
+// Crea un nuevo cliente (módulo de Marketing/Ventas)
+app.post('/internal/erp/customers', async (req, res) => {
+  try {
+    console.log(`[ERP-SERVICE] 👥 Módulo MARKETING/VENTAS - Creando nuevo cliente`);
+    
+    const dbResponse = await axios.post(`${DB_MOCK_URL}/db/customers`, req.body);
+    
+    await sendLog('info', `Cliente creado`, { customerId: dbResponse.data.data.id });
+    
+    res.json({ 
+      success: true, 
+      data: dbResponse.data.data,
+      module: 'marketing-ventas',
+      message: 'Cliente creado exitosamente'
+    });
+  } catch (error: any) {
+    console.error('[ERP-SERVICE] ❌ Error creando cliente:', error.message);
+    res.status(500).json({ success: false, error: 'Error creando cliente' });
+  }
+});
+
+// PUT /internal/erp/customers/:id
+// Actualiza un cliente (módulo de Marketing/Ventas)
+app.put('/internal/erp/customers/:id', async (req, res) => {
+  try {
+    console.log(`[ERP-SERVICE] 👥 Módulo MARKETING/VENTAS - Actualizando cliente ${req.params.id}`);
+    
+    const dbResponse = await axios.put(`${DB_MOCK_URL}/db/customers/${req.params.id}`, req.body);
+    
+    await sendLog('info', `Cliente actualizado`, { customerId: req.params.id });
+    
+    res.json({ 
+      success: true, 
+      data: dbResponse.data.data,
+      module: 'marketing-ventas',
+      message: 'Cliente actualizado exitosamente'
+    });
+  } catch (error: any) {
+    console.error('[ERP-SERVICE] ❌ Error actualizando cliente:', error.message);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error actualizando cliente' 
+    });
+  }
+});
+
+// DELETE /internal/erp/customers/:id
+// Elimina un cliente (módulo de Marketing/Ventas)
+app.delete('/internal/erp/customers/:id', async (req, res) => {
+  try {
+    console.log(`[ERP-SERVICE] 👥 Módulo MARKETING/VENTAS - Eliminando cliente ${req.params.id}`);
+    
+    await axios.delete(`${DB_MOCK_URL}/db/customers/${req.params.id}`);
+    
+    await sendLog('info', `Cliente eliminado`, { customerId: req.params.id });
+    
+    res.json({ 
+      success: true, 
+      message: 'Cliente eliminado exitosamente',
+      module: 'marketing-ventas'
+    });
+  } catch (error: any) {
+    console.error('[ERP-SERVICE] ❌ Error eliminando cliente:', error.message);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error eliminando cliente' 
+    });
   }
 });
 
@@ -289,5 +499,3 @@ app.listen(PORT, () => {
   console.log(`[ERP-SERVICE] 🔗 Conectado a monitoring: ${MONITORING_URL}`);
   console.log(`[ERP-SERVICE] 🔗 Health check: http://localhost:${PORT}/health\n`);
 });
-
-
