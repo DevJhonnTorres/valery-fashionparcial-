@@ -180,3 +180,4 @@ curl http://localhost:3006/health  # DR Region
 - Los logs se muestran en la consola donde corre cada servicio
 - Los datos se persisten en archivos JSON en `data/`
 
+

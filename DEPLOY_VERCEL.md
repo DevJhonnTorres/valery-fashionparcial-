@@ -38,3 +38,4 @@ Después de configurar, el build debería:
 3. Generar el build de Vite en `dist/`
 4. Desplegar los archivos estáticos
 
+

@@ -469,3 +469,4 @@ Este proyecto es una demo educativa. Úsalo libremente para presentaciones y apr
 
 **Creado para demostrar arquitectura de TI de Valery Fashion** 🏢👗
 
+

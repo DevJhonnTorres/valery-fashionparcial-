@@ -50,3 +50,4 @@ Después de configurar, el build debería:
 
 Pega aquí los logs completos del build de Vercel para diagnosticar el problema específico.
 
+

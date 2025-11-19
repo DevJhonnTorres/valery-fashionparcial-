@@ -27,3 +27,4 @@ echo ""
 # Iniciar todos los servicios
 pnpm dev
 
+

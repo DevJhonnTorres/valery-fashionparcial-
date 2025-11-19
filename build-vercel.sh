@@ -23,3 +23,4 @@ cp -r apps/portal-web/dist ./dist
 
 echo "✅ Build completado! Dist está en ./dist"
 
+

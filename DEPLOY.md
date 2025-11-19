@@ -130,3 +130,4 @@ Si los servicios backend están en otra plataforma:
 - Verifica que `VITE_API_URL` esté configurado correctamente
 - Asegúrate de que los servicios backend estén accesibles públicamente
 
+

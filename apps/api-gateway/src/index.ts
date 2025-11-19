@@ -167,6 +167,28 @@ app.get('/api/inventory', async (req, res) => {
 });
 
 /**
+ * GET /api/customers
+ * Lista todos los clientes
+ * Reenvía a erp-service
+ */
+app.get('/api/customers', async (req, res) => {
+  try {
+    await sendLog('info', 'Consulta de clientes recibida', { path: '/api/customers' });
+    
+    console.log(`[API-GATEWAY] 📥 GET /api/customers - Reenviando a erp-service...`);
+    const result = await proxyToService('erp-service', ERP_SERVICE_URL, '/internal/erp/customers', 'GET');
+    
+    res.json(result);
+  } catch (error: any) {
+    await sendLog('error', `Error consultando clientes: ${error.message}`);
+    res.status(error.response?.status || 500).json({ 
+      success: false, 
+      error: 'Error procesando solicitud' 
+    });
+  }
+});
+
+/**
  * GET /api/reports
  * Genera un reporte consolidado
  * Reenvía a erp-service
@@ -292,4 +314,5 @@ app.listen(PORT, () => {
   console.log(`[API-GATEWAY] 🔗 Conectado a monitoring: ${MONITORING_URL}`);
   console.log(`[API-GATEWAY] 🔗 Health check: http://localhost:${PORT}/health\n`);
 });
+
 
