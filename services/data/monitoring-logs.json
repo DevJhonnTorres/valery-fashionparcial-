@@ -1340,5 +1340,1190 @@
     "metadata": {
       "count": 1
     }
+  },
+  {
+    "id": "131",
+    "timestamp": "2025-11-19T21:22:52.560Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "132",
+    "timestamp": "2025-11-19T21:22:52.577Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "133",
+    "timestamp": "2025-11-19T21:22:52.644Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "134",
+    "timestamp": "2025-11-19T21:22:52.683Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "135",
+    "timestamp": "2025-11-19T21:22:52.720Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "136",
+    "timestamp": "2025-11-19T21:22:52.791Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "137",
+    "timestamp": "2025-11-19T21:22:52.824Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "138",
+    "timestamp": "2025-11-19T21:22:52.827Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "139",
+    "timestamp": "2025-11-19T21:23:01.030Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Solicitud de backup completo recibida",
+    "metadata": {
+      "path": "/api/backup/full"
+    }
+  },
+  {
+    "id": "140",
+    "timestamp": "2025-11-19T21:23:01.108Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Backup completo iniciado",
+    "metadata": {
+      "backupId": "3"
+    }
+  },
+  {
+    "id": "141",
+    "timestamp": "2025-11-19T21:23:03.585Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "142",
+    "timestamp": "2025-11-19T21:23:03.611Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "143",
+    "timestamp": "2025-11-19T21:23:16.803Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Solicitud de creación de pedido recibida",
+    "metadata": {
+      "path": "/api/orders",
+      "method": "POST"
+    }
+  },
+  {
+    "id": "144",
+    "timestamp": "2025-11-19T21:23:16.980Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Pedido creado exitosamente",
+    "metadata": {
+      "orderId": "8",
+      "customerId": "1",
+      "productId": "103",
+      "quantity": 21,
+      "totalPrice": 4199.79
+    }
+  },
+  {
+    "id": "145",
+    "timestamp": "2025-11-19T21:23:16.989Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Pedido creado exitosamente",
+    "metadata": {
+      "orderId": "8"
+    }
+  },
+  {
+    "id": "146",
+    "timestamp": "2025-11-19T21:23:17.006Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de pedidos recibida",
+    "metadata": {
+      "path": "/api/orders"
+    }
+  },
+  {
+    "id": "147",
+    "timestamp": "2025-11-19T21:23:17.024Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de pedidos realizada",
+    "metadata": {
+      "count": 8
+    }
+  },
+  {
+    "id": "148",
+    "timestamp": "2025-11-19T21:23:17.053Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "149",
+    "timestamp": "2025-11-19T21:23:17.080Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "150",
+    "timestamp": "2025-11-19T21:23:20.752Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Actualización de pedido recibida",
+    "metadata": {
+      "path": "/api/orders/1",
+      "method": "PUT"
+    }
+  },
+  {
+    "id": "151",
+    "timestamp": "2025-11-19T21:23:20.801Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Pedido actualizado",
+    "metadata": {
+      "orderId": "1",
+      "updates": {
+        "status": "completed"
+      }
+    }
+  },
+  {
+    "id": "152",
+    "timestamp": "2025-11-19T21:23:20.864Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de pedidos recibida",
+    "metadata": {
+      "path": "/api/orders"
+    }
+  },
+  {
+    "id": "153",
+    "timestamp": "2025-11-19T21:23:20.885Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de pedidos realizada",
+    "metadata": {
+      "count": 8
+    }
+  },
+  {
+    "id": "154",
+    "timestamp": "2025-11-19T21:23:23.592Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "155",
+    "timestamp": "2025-11-19T21:23:23.604Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "156",
+    "timestamp": "2025-11-19T21:23:34.391Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Actualización de producto recibida",
+    "metadata": {
+      "path": "/api/inventory/102",
+      "method": "PUT"
+    }
+  },
+  {
+    "id": "157",
+    "timestamp": "2025-11-19T21:23:34.413Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Producto actualizado",
+    "metadata": {
+      "productId": "102"
+    }
+  },
+  {
+    "id": "158",
+    "timestamp": "2025-11-19T21:23:34.438Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "159",
+    "timestamp": "2025-11-19T21:23:34.453Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "160",
+    "timestamp": "2025-11-19T21:23:36.831Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "161",
+    "timestamp": "2025-11-19T21:23:36.859Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "162",
+    "timestamp": "2025-11-19T21:23:43.932Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Solicitud de reporte recibida",
+    "metadata": {
+      "path": "/api/reports"
+    }
+  },
+  {
+    "id": "163",
+    "timestamp": "2025-11-19T21:23:43.966Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Reporte generado exitosamente",
+    "metadata": {
+      "totalOrders": 8,
+      "totalProducts": 3,
+      "totalCustomers": 1
+    }
+  },
+  {
+    "id": "164",
+    "timestamp": "2025-11-19T21:23:45.252Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "165",
+    "timestamp": "2025-11-19T21:23:45.271Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "166",
+    "timestamp": "2025-11-19T21:23:57.867Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Creación de cliente recibida",
+    "metadata": {
+      "path": "/api/customers",
+      "method": "POST"
+    }
+  },
+  {
+    "id": "167",
+    "timestamp": "2025-11-19T21:23:57.892Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Cliente creado",
+    "metadata": {
+      "customerId": "2"
+    }
+  },
+  {
+    "id": "168",
+    "timestamp": "2025-11-19T21:23:57.914Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "169",
+    "timestamp": "2025-11-19T21:23:57.933Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 2
+    }
+  },
+  {
+    "id": "170",
+    "timestamp": "2025-11-19T21:24:02.603Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Eliminación de cliente recibida",
+    "metadata": {
+      "path": "/api/customers/2",
+      "method": "DELETE"
+    }
+  },
+  {
+    "id": "171",
+    "timestamp": "2025-11-19T21:24:02.629Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Cliente eliminado",
+    "metadata": {
+      "customerId": "2"
+    }
+  },
+  {
+    "id": "172",
+    "timestamp": "2025-11-19T21:24:02.668Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "173",
+    "timestamp": "2025-11-19T21:24:02.691Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "174",
+    "timestamp": "2025-11-19T21:24:03.955Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "175",
+    "timestamp": "2025-11-19T21:24:03.969Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "176",
+    "timestamp": "2025-11-19T21:24:04.857Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de pedidos recibida",
+    "metadata": {
+      "path": "/api/orders"
+    }
+  },
+  {
+    "id": "177",
+    "timestamp": "2025-11-19T21:24:04.878Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de pedidos realizada",
+    "metadata": {
+      "count": 8
+    }
+  },
+  {
+    "id": "178",
+    "timestamp": "2025-11-19T21:24:04.987Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de pedidos recibida",
+    "metadata": {
+      "path": "/api/orders"
+    }
+  },
+  {
+    "id": "179",
+    "timestamp": "2025-11-19T21:24:05.047Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de pedidos realizada",
+    "metadata": {
+      "count": 8
+    }
+  },
+  {
+    "id": "180",
+    "timestamp": "2025-11-19T21:24:09.456Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de pedidos recibida",
+    "metadata": {
+      "path": "/api/orders"
+    }
+  },
+  {
+    "id": "181",
+    "timestamp": "2025-11-19T21:24:09.473Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de pedidos realizada",
+    "metadata": {
+      "count": 8
+    }
+  },
+  {
+    "id": "182",
+    "timestamp": "2025-11-19T21:24:10.028Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "183",
+    "timestamp": "2025-11-19T21:24:10.073Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "184",
+    "timestamp": "2025-11-19T21:24:10.848Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "185",
+    "timestamp": "2025-11-19T21:24:10.869Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "186",
+    "timestamp": "2025-11-19T21:24:11.349Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Solicitud de reporte recibida",
+    "metadata": {
+      "path": "/api/reports"
+    }
+  },
+  {
+    "id": "187",
+    "timestamp": "2025-11-19T21:24:11.385Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Reporte generado exitosamente",
+    "metadata": {
+      "totalOrders": 8,
+      "totalProducts": 3,
+      "totalCustomers": 1
+    }
+  },
+  {
+    "id": "188",
+    "timestamp": "2025-11-19T21:25:00.525Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "189",
+    "timestamp": "2025-11-19T21:25:00.533Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "190",
+    "timestamp": "2025-11-19T21:25:00.548Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "191",
+    "timestamp": "2025-11-19T21:25:00.552Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "192",
+    "timestamp": "2025-11-19T21:25:00.557Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "193",
+    "timestamp": "2025-11-19T21:25:00.570Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "194",
+    "timestamp": "2025-11-19T21:25:00.579Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "195",
+    "timestamp": "2025-11-19T21:25:00.586Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "196",
+    "timestamp": "2025-11-19T22:17:01.984Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "197",
+    "timestamp": "2025-11-19T22:17:01.995Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "198",
+    "timestamp": "2025-11-19T22:17:02.051Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "199",
+    "timestamp": "2025-11-19T22:17:02.057Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "200",
+    "timestamp": "2025-11-19T22:17:02.103Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "201",
+    "timestamp": "2025-11-19T22:17:02.111Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "202",
+    "timestamp": "2025-11-19T22:17:02.135Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "203",
+    "timestamp": "2025-11-19T22:17:02.146Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "204",
+    "timestamp": "2025-11-19T22:17:29.199Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de pedidos recibida",
+    "metadata": {
+      "path": "/api/orders"
+    }
+  },
+  {
+    "id": "205",
+    "timestamp": "2025-11-19T22:17:29.224Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de pedidos realizada",
+    "metadata": {
+      "count": 8
+    }
+  },
+  {
+    "id": "206",
+    "timestamp": "2025-11-19T22:17:32.447Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "207",
+    "timestamp": "2025-11-19T22:17:32.466Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "208",
+    "timestamp": "2025-11-19T22:17:35.411Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "209",
+    "timestamp": "2025-11-19T22:17:35.428Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "210",
+    "timestamp": "2025-11-19T22:17:37.574Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Solicitud de reporte recibida",
+    "metadata": {
+      "path": "/api/reports"
+    }
+  },
+  {
+    "id": "211",
+    "timestamp": "2025-11-19T22:17:37.595Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Reporte generado exitosamente",
+    "metadata": {
+      "totalOrders": 8,
+      "totalProducts": 3,
+      "totalCustomers": 1
+    }
+  },
+  {
+    "id": "212",
+    "timestamp": "2025-11-19T22:17:39.405Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "213",
+    "timestamp": "2025-11-19T22:17:39.427Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "214",
+    "timestamp": "2025-11-19T22:17:42.647Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "215",
+    "timestamp": "2025-11-19T22:17:42.666Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "216",
+    "timestamp": "2025-11-19T22:17:46.112Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de pedidos recibida",
+    "metadata": {
+      "path": "/api/orders"
+    }
+  },
+  {
+    "id": "217",
+    "timestamp": "2025-11-19T22:17:46.146Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de pedidos realizada",
+    "metadata": {
+      "count": 8
+    }
+  },
+  {
+    "id": "218",
+    "timestamp": "2025-11-19T22:17:52.517Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Solicitud de creación de pedido recibida",
+    "metadata": {
+      "path": "/api/orders",
+      "method": "POST"
+    }
+  },
+  {
+    "id": "219",
+    "timestamp": "2025-11-19T22:17:52.549Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Pedido creado exitosamente",
+    "metadata": {
+      "orderId": "9",
+      "customerId": "1",
+      "productId": "103",
+      "quantity": 1,
+      "totalPrice": 199.99
+    }
+  },
+  {
+    "id": "220",
+    "timestamp": "2025-11-19T22:17:52.555Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Pedido creado exitosamente",
+    "metadata": {
+      "orderId": "9"
+    }
+  },
+  {
+    "id": "221",
+    "timestamp": "2025-11-19T22:17:52.566Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de pedidos recibida",
+    "metadata": {
+      "path": "/api/orders"
+    }
+  },
+  {
+    "id": "222",
+    "timestamp": "2025-11-19T22:17:52.585Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de pedidos realizada",
+    "metadata": {
+      "count": 9
+    }
+  },
+  {
+    "id": "223",
+    "timestamp": "2025-11-19T22:17:52.597Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "224",
+    "timestamp": "2025-11-19T22:17:52.607Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "225",
+    "timestamp": "2025-11-19T22:17:56.212Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Solicitud de reporte recibida",
+    "metadata": {
+      "path": "/api/reports"
+    }
+  },
+  {
+    "id": "226",
+    "timestamp": "2025-11-19T22:17:56.246Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Reporte generado exitosamente",
+    "metadata": {
+      "totalOrders": 9,
+      "totalProducts": 3,
+      "totalCustomers": 1
+    }
+  },
+  {
+    "id": "227",
+    "timestamp": "2025-11-19T22:18:31.091Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "228",
+    "timestamp": "2025-11-19T22:18:31.099Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "229",
+    "timestamp": "2025-11-19T22:18:31.154Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "230",
+    "timestamp": "2025-11-19T22:18:31.162Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "231",
+    "timestamp": "2025-11-19T22:18:31.171Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "232",
+    "timestamp": "2025-11-19T22:18:31.180Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "233",
+    "timestamp": "2025-11-19T22:18:31.185Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "234",
+    "timestamp": "2025-11-19T22:18:31.194Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "235",
+    "timestamp": "2025-11-19T22:22:37.796Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "236",
+    "timestamp": "2025-11-19T22:22:37.806Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "237",
+    "timestamp": "2025-11-19T22:22:37.866Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "238",
+    "timestamp": "2025-11-19T22:22:37.872Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "239",
+    "timestamp": "2025-11-19T22:22:37.883Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "240",
+    "timestamp": "2025-11-19T22:22:37.891Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "241",
+    "timestamp": "2025-11-19T22:22:37.904Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "242",
+    "timestamp": "2025-11-19T22:22:37.914Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
+  },
+  {
+    "id": "243",
+    "timestamp": "2025-11-19T22:23:29.441Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de inventario recibida",
+    "metadata": {
+      "path": "/api/inventory"
+    }
+  },
+  {
+    "id": "244",
+    "timestamp": "2025-11-19T22:23:29.443Z",
+    "service": "api-gateway",
+    "level": "info",
+    "message": "Consulta de clientes recibida",
+    "metadata": {
+      "path": "/api/customers"
+    }
+  },
+  {
+    "id": "245",
+    "timestamp": "2025-11-19T22:23:29.463Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de inventario realizada",
+    "metadata": {
+      "count": 3
+    }
+  },
+  {
+    "id": "246",
+    "timestamp": "2025-11-19T22:23:29.472Z",
+    "service": "erp-service",
+    "level": "info",
+    "message": "Consulta de clientes realizada",
+    "metadata": {
+      "count": 1
+    }
   }
 ]

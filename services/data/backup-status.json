@@ -1,7 +1,7 @@
 {
-  "lastFullBackup": "2025-11-19T20:12:09.726Z",
+  "lastFullBackup": "2025-11-19T21:23:01.098Z",
   "lastIncrementalBackup": null,
-  "totalBackups": 2,
+  "totalBackups": 3,
   "backups": [
     {
       "id": "1",
@@ -23,6 +23,17 @@
       "location": {
         "local": "/Users/Alex/Desktop/valery fashion parcial/services/data/backups/backup-full-1763583129726.json",
         "cloud": "s3://valery-fashion-backups/backup-full-1763583129726.json"
+      }
+    },
+    {
+      "id": "3",
+      "fileName": "backup-full-1763587381098.json",
+      "type": "full",
+      "timestamp": "2025-11-19T21:23:01.098Z",
+      "size": 1309,
+      "location": {
+        "local": "/Users/Alex/Desktop/valery fashion parcial/services/data/backups/backup-full-1763587381098.json",
+        "cloud": "s3://valery-fashion-backups/backup-full-1763587381098.json"
       }
     }
   ]

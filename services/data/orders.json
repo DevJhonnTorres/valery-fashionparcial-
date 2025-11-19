@@ -4,8 +4,9 @@
     "customerId": "1",
     "productId": "101",
     "quantity": 5,
-    "status": "pending",
-    "createdAt": "2025-11-18T04:38:44.416Z"
+    "status": "completed",
+    "createdAt": "2025-11-18T04:38:44.416Z",
+    "updatedAt": "2025-11-19T21:23:20.786Z"
   },
   {
     "id": "2",
@@ -60,5 +61,23 @@
     "status": "pending",
     "totalPrice": 89.99,
     "createdAt": "2025-11-19T21:12:53.733Z"
+  },
+  {
+    "id": "8",
+    "customerId": "1",
+    "productId": "103",
+    "quantity": 21,
+    "status": "pending",
+    "totalPrice": 4199.79,
+    "createdAt": "2025-11-19T21:23:16.976Z"
+  },
+  {
+    "id": "9",
+    "customerId": "1",
+    "productId": "103",
+    "quantity": 1,
+    "status": "pending",
+    "totalPrice": 199.99,
+    "createdAt": "2025-11-19T22:17:52.546Z"
   }
 ]

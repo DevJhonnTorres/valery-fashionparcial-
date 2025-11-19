@@ -403,7 +403,9 @@ function App() {
     <div className="app">
       <header className="header">
         <div className="header-content">
-          <h1>🏢 Valery Fashion</h1>
+          <p className="company-top">DISTRIBUCIONES</p>
+          <h1>VALERY FASHION</h1>
+          <p className="company-bottom">CALI SAS</p>
           <p className="subtitle">Sistema de Gestión ERP - Demo Arquitectura TI</p>
         </div>
       </header>

@@ -1,0 +1,98 @@
+{
+  "timestamp": "2025-11-19T21:23:01.098Z",
+  "type": "full",
+  "data": {
+    "orders": [
+      {
+        "id": "1",
+        "customerId": "1",
+        "productId": "101",
+        "quantity": 5,
+        "status": "pending",
+        "createdAt": "2025-11-18T04:38:44.416Z"
+      },
+      {
+        "id": "2",
+        "customerId": "1",
+        "productId": "101",
+        "quantity": 2,
+        "status": "pending",
+        "totalPrice": 599.98,
+        "createdAt": "2025-11-18T04:46:25.103Z"
+      },
+      {
+        "id": "3",
+        "customerId": "1",
+        "productId": "101",
+        "quantity": 2,
+        "status": "pending",
+        "totalPrice": 599.98,
+        "createdAt": "2025-11-19T20:11:38.585Z"
+      },
+      {
+        "id": "4",
+        "customerId": "1",
+        "productId": "101",
+        "quantity": 2,
+        "status": "pending",
+        "totalPrice": 599.98,
+        "createdAt": "2025-11-19T20:11:42.739Z"
+      },
+      {
+        "id": "5",
+        "customerId": "1",
+        "productId": "101",
+        "quantity": 2,
+        "status": "pending",
+        "totalPrice": 599.98,
+        "createdAt": "2025-11-19T20:11:43.495Z"
+      },
+      {
+        "id": "6",
+        "customerId": "1",
+        "productId": "101",
+        "quantity": 2,
+        "status": "pending",
+        "totalPrice": 599.98,
+        "createdAt": "2025-11-19T20:11:44.311Z"
+      },
+      {
+        "id": "7",
+        "customerId": "1",
+        "productId": "102",
+        "quantity": 1,
+        "status": "pending",
+        "totalPrice": 89.99,
+        "createdAt": "2025-11-19T21:12:53.733Z"
+      }
+    ],
+    "inventory": [
+      {
+        "id": "101",
+        "name": "Vestido Elegante",
+        "stock": 50,
+        "price": 299.99
+      },
+      {
+        "id": "102",
+        "name": "Blusa Casual",
+        "stock": 30,
+        "price": 89.99
+      },
+      {
+        "id": "103",
+        "name": "Pantalón Formal",
+        "stock": 25,
+        "price": 199.99
+      }
+    ],
+    "customers": [
+      {
+        "id": "1",
+        "name": "María González",
+        "email": "maria@example.com",
+        "tier": "premium"
+      }
+    ]
+  }
+}
